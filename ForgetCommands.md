@@ -12,6 +12,10 @@
     iconv -f CP1251 -t UTF-8 <currentFile>.txt > <new_file>.txt
 
 ## Split .flac file with .cue file
+    check, that flac is installed!!
+    sudo apt install flac
+    !check about ` symbols in .cue file
+    
     shnsplit -f file.cue -t %n-%t -o flac file.flac
 
 ## Get display resolution 

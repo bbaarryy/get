@@ -27,4 +27,5 @@
 # Snowflakes
     ~/Downloads/Snowhush-x86_64.AppImage
 
-
+# Non-killing programm (from terminal)
+    setsid ... 2>/dev/null &

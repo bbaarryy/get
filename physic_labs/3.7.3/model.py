@@ -65,7 +65,7 @@ xs = [[600,540,820,900,840,460,740],
       [670,510,620,720,540,560,770]]
 
 for i in range(len(xs)):
-    plt.plot(e,xs[i])
+    plt.scatter(e,xs[i])
 
 
 # plt.subplot(2, 1, 1)

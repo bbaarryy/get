@@ -29,3 +29,7 @@
 
 # Non-killing programm (from terminal)
     setsid ... 2>/dev/null &
+
+# Sounds on Hyprland
+    /usr/share/sounds/freedesktop/stereo
+    
